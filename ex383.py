@@ -1,0 +1,8 @@
+symbol = input("Введіть символ: ")
+print(" " + symbol*3)
+print(symbol + " " + " " + symbol)
+print(symbol + " " + " " + symbol)
+print(symbol*5)
+print(symbol + " " + " " + symbol)
+print(symbol + " " + " " + symbol)
+print(symbol + " " + " " + symbol)
